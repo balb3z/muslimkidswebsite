@@ -1,6 +1,7 @@
 (() => {
   document.documentElement.dataset.staticSite = "ready";
   const emailAddress = "info@muslimskids.com";
+  const loginUrl = "https://system.muslimskids.com/login";
   const quranBase = "/wp-content/plugins/quran-text-multilanguage/inc/quran/";
   const supportedLanguages = new Set([
     "albanian", "azerbaijani", "bengali", "bosnian", "bulgarian",
@@ -11,6 +12,14 @@
   ]);
 
   document.addEventListener("click", (event) => {
+    const loginLink = event.target.closest(".menu-item-3725 > a");
+    if (loginLink) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      window.location.assign(loginUrl);
+      return;
+    }
+
     const toggle = event.target.closest(".elementor-menu-toggle");
     if (!toggle) return;
 
@@ -68,6 +77,10 @@
   }, true);
 
   const initializeStaticSite = () => {
+    for (const loginLink of document.querySelectorAll(".menu-item-3725 > a")) {
+      loginLink.href = loginUrl;
+    }
+
     for (const form of document.querySelectorAll("form.wpforms-form")) {
       initializeStaticForm(form);
       if (form.querySelector(".static-form-note")) continue;
