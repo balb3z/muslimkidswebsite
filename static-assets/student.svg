@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 200" role="img" aria-labelledby="title">
+  <title id="title">Student</title>
+  <rect width="150" height="200" rx="18" fill="#f3d567"/>
+  <circle cx="75" cy="67" r="34" fill="#8d5524"/>
+  <path fill="#4d6fb8" d="M27 188c3-47 20-72 48-72s45 25 48 72z"/>
+  <path fill="#fff" d="M57 68c5 6 11 9 18 9s13-3 18-9c-2 15-8 23-18 23S59 83 57 68z"/>
+  <circle cx="63" cy="61" r="3" fill="#222"/>
+  <circle cx="87" cy="61" r="3" fill="#222"/>
+</svg>
