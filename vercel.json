@@ -1,26 +1,215 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": true,
   "redirects": [
-    { "source": "/wp-admin/:path*", "destination": "/", "permanent": true },
-    { "source": "/wp-login.php", "destination": "/", "permanent": true },
-    { "source": "/wp-json/:path*", "destination": "/", "permanent": true },
-    { "source": "/xmlrpc.php", "destination": "/", "permanent": true }
-  ],
-  "headers": [
     {
-      "source": "/:path*",
-      "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
-      ]
+      "source": "/about-us",
+      "destination": "/#/about",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/#/about",
+      "permanent": true
+    },
+    {
+      "source": "/muslims-kids-courses",
+      "destination": "/#/courses",
+      "permanent": true
+    },
+    {
+      "source": "/muslims-kids-courses/",
+      "destination": "/#/courses",
+      "permanent": true
+    },
+    {
+      "source": "/quran-for-kids",
+      "destination": "/#/courses/quran",
+      "permanent": true
+    },
+    {
+      "source": "/quran-for-kids/",
+      "destination": "/#/courses/quran",
+      "permanent": true
+    },
+    {
+      "source": "/arabic-course-for-kids",
+      "destination": "/#/courses/arabic",
+      "permanent": true
+    },
+    {
+      "source": "/arabic-course-for-kids/",
+      "destination": "/#/courses/arabic",
+      "permanent": true
+    },
+    {
+      "source": "/islamic-studies-for-kids",
+      "destination": "/#/courses/islamic",
+      "permanent": true
+    },
+    {
+      "source": "/islamic-studies-for-kids/",
+      "destination": "/#/courses/islamic",
+      "permanent": true
+    },
+    {
+      "source": "/adults-courses",
+      "destination": "/#/courses/adults",
+      "permanent": true
+    },
+    {
+      "source": "/adults-courses/",
+      "destination": "/#/courses/adults",
+      "permanent": true
+    },
+    {
+      "source": "/new-muslims",
+      "destination": "/#/courses/new-muslims",
+      "permanent": true
+    },
+    {
+      "source": "/new-muslims/",
+      "destination": "/#/courses/new-muslims",
+      "permanent": true
+    },
+    {
+      "source": "/free-trial",
+      "destination": "/#/trial",
+      "permanent": true
+    },
+    {
+      "source": "/free-trial/",
+      "destination": "/#/trial",
+      "permanent": true
+    },
+    {
+      "source": "/be-a-tutor",
+      "destination": "/#/tutor",
+      "permanent": true
+    },
+    {
+      "source": "/be-a-tutor/",
+      "destination": "/#/tutor",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/#/contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/#/contact",
+      "permanent": true
+    },
+    {
+      "source": "/listen-quran",
+      "destination": "/#/quran",
+      "permanent": true
+    },
+    {
+      "source": "/listen-quran/",
+      "destination": "/#/quran",
+      "permanent": true
+    },
+    {
+      "source": "/muslims-kids-heros",
+      "destination": "/#/heroes",
+      "permanent": true
+    },
+    {
+      "source": "/muslims-kids-heros/",
+      "destination": "/#/heroes",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/library",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/library/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/noor-al-bayan",
+      "destination": "/#/noor",
+      "permanent": true
+    },
+    {
+      "source": "/noor-al-bayan/",
+      "destination": "/#/noor",
+      "permanent": true
+    },
+    {
+      "source": "/wp-admin/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-login.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-json/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/xmlrpc.php",
+      "destination": "/",
+      "permanent": true
     },
     {
       "source": "/wp-content/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-includes/:path*",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     }
   ]
