@@ -436,7 +436,6 @@ body{background:var(--ground);font-family:var(--ft);color:var(--ink);-webkit-fon
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 .ico.ai{width:1.15em;height:1.15em}
 .mk{white-space:nowrap;unicode-bidi:isolate}
-.rv{opacity:1}
 
 /* ---------- buttons ---------- */
 .pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:999px;font-family:var(--fd);font-weight:700;font-size:16.5px;line-height:1.1;padding:10px 24px 8px;text-decoration:none;cursor:pointer;white-space:nowrap;border:1px solid transparent;box-shadow:var(--sh1);transition:transform .18s ease-out,box-shadow .18s ease-out,background-color .18s;color:var(--ink);background:#fff}
@@ -527,38 +526,149 @@ body{background:var(--ground);font-family:var(--ft);color:var(--ink);-webkit-fon
 .more svg{width:18px;height:18px}
 [dir=rtl] .more svg,[dir=rtl] .ccard .mr svg,[dir=rtl] .tool .mr svg{transform:scaleX(-1)}
 
-/* ---------- hero ---------- */
-.ahero{position:relative;overflow:hidden;background:linear-gradient(180deg,#e7f6f2 0%,#f1faf7 55%,var(--ground) 100%);padding:72px 0 110px}
-.ahero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(246,201,14,.20),transparent 65%);inset-inline-end:-160px;top:-220px;pointer-events:none}
-.ahero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;position:relative}
-.ahero h1{font-family:var(--fd);font-size:clamp(40px,5.4vw,70px);font-weight:800;line-height:1.04;color:var(--ink);margin:0 0 22px;text-wrap:balance;letter-spacing:-.01em}
-[dir=rtl] .ahero h1{line-height:1.25;letter-spacing:0}
-.ahero h1 em{font-style:normal;color:var(--teal-d);white-space:nowrap;background:linear-gradient(transparent 68%,rgba(246,201,14,.45) 68% 88%,transparent 88%)}
-.ahero p.lead{font-size:19px;color:var(--ink2)}
-.ahero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
-.ahero .trust{display:flex;gap:10px 24px;flex-wrap:wrap;margin-top:32px;padding:0;list-style:none}
-.ahero .trust li{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15px;color:var(--ink)}
-.ahero .trust .ico{width:26px;height:26px}
-.hframe{position:relative}
-.hfloat{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;border-radius:16px;padding:10px 16px 10px 12px;box-shadow:var(--sh3);font-size:14px;line-height:1.3;z-index:2}
-[dir=rtl] .hfloat{padding:10px 12px 10px 16px}
-.hfloat .ico{width:38px;height:38px;flex:0 0 38px}
-.hfloat b{display:block;font-family:var(--fd);font-weight:800;font-size:16px;color:var(--ink)}
-.hfloat small{color:var(--ink2)}
-.hfloat.a{bottom:-22px;inset-inline-start:-26px}
-.hfloat.b{top:22px;inset-inline-end:-22px}
-.blocks{position:relative;direction:rtl;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:520px;margin-inline:auto;padding-bottom:14px}
-.blk{aspect-ratio:1/1;border-radius:24px;background:var(--c);display:flex;align-items:center;justify-content:center;font-family:'Uthmani','HadithAR',serif;font-size:clamp(54px,7.4vw,96px);line-height:1;color:#fff;box-shadow:var(--sh3);position:relative;animation:drop .7s cubic-bezier(.34,1.56,.64,1) both;animation-delay:calc(var(--i)*.12s + .1s);padding-bottom:.12em}
-.blk:nth-child(even){transform:translateY(12px)}
-@keyframes drop{from{opacity:0;translate:0 -70px}to{opacity:1;translate:0 0}}
-.shelf{display:none}
-.iqra{direction:ltr;text-align:center;margin-top:26px;font-size:16px;color:var(--ink2)}
-[dir=rtl] .iqra{direction:rtl}
-.iqra b{font-family:var(--fd);font-size:22px;color:var(--ink);display:block}
-.hchips{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
-.hchip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:var(--bd);border-radius:999px;padding:6px 14px 6px 8px;font-weight:600;font-size:14.5px}
-[dir=rtl] .hchip{padding:6px 8px 6px 14px}
-.hchip .ico{width:30px;height:30px}
+/* ---------- hero (21st reference: Lyssna platform hero · ui-ux-pro-max: Product Demo + Trust) ---------- */
+.ahero{position:relative;overflow:hidden;background:#f6fbfa;padding:76px 0 120px;text-align:center}
+.ahero .hbg{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(19,129,129,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(19,129,129,.08) 1px,transparent 1px);background-size:56px 56px;background-position:center top;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent 92%);mask-image:linear-gradient(180deg,#000 30%,transparent 92%)}
+.ahero::before,.ahero::after{content:"";position:absolute;border-radius:50%;pointer-events:none;filter:blur(10px)}
+.ahero::before{width:720px;height:720px;top:-420px;left:50%;margin-left:-360px;background:radial-gradient(circle,rgba(63,184,185,.30),transparent 65%)}
+.ahero::after{width:520px;height:520px;bottom:-260px;inset-inline-end:-160px;background:radial-gradient(circle,rgba(246,201,14,.22),transparent 65%)}
+.htxt{position:relative;max-width:840px;margin:0 auto;z-index:2}
+.htxt>*{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.htxt>*:nth-child(2){animation-delay:.08s}.htxt>*:nth-child(3){animation-delay:.16s}.htxt>*:nth-child(4){animation-delay:.24s}.htxt>*:nth-child(5){animation-delay:.32s}
+.ahero h1{font-family:var(--fd);font-size:clamp(40px,5.8vw,76px);font-weight:800;line-height:1.04;color:var(--ink);margin:6px 0 20px;text-wrap:balance;letter-spacing:-.015em}
+[dir=rtl] .ahero h1{line-height:1.28;letter-spacing:0}
+.ahero h1 em{font-style:normal;color:var(--teal-d);white-space:nowrap;background:linear-gradient(transparent 70%,rgba(246,201,14,.5) 70% 88%,transparent 88%)}
+.ahero p.lead{font-size:19px;color:var(--ink2);margin:0 auto;max-width:60ch}
+.ahero .ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:32px}
+.hchk{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin-top:22px;list-style:none;padding:0;font-size:14.5px;color:var(--ink2);font-weight:500}
+.hchk li{display:inline-flex;align-items:center;gap:7px}
+.hchk svg{width:18px;height:18px}
+.hcol{position:relative;max-width:1080px;margin:60px auto 0;z-index:2}
+.hcol>*{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.hcol>.mock{animation-delay:.35s}.hcol>.hc.p{animation-delay:.55s}.hcol>.hc.h{animation-delay:.7s}.hcol>.cur{animation-delay:.9s}
+.ahero .mock{position:relative;width:min(620px,100%);margin:0 auto;text-align:start;transform:none;box-shadow:0 30px 70px rgba(11,74,74,.18),0 0 0 1px rgba(11,74,74,.06)}
+.hc{position:absolute;z-index:3;width:250px;background:#fff;border-radius:18px;box-shadow:0 24px 50px rgba(11,74,74,.16),0 0 0 1px rgba(11,74,74,.05);padding:16px 18px;text-align:start;font-size:14px}
+.hc.p{inset-inline-start:0;top:70px}
+.hc.h{inset-inline-end:0;top:150px}
+.hct{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px;font-family:var(--fd);font-weight:800;font-size:16px;color:var(--ink);margin-bottom:10px}
+.hct span{white-space:nowrap;font-family:var(--ft);font-size:12px;font-weight:600;color:var(--teal-d);background:var(--mint);padding:3px 10px;border-radius:999px}
+.plan{list-style:none;padding:0;display:grid;gap:8px}
+.plan li{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;color:var(--ink2);font-weight:500}
+.plan li i{width:20px;height:20px;border-radius:50%;border:2px solid #cfdcd9;flex:0 0 20px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;color:#fff}
+.plan li.d i{background:var(--teal-d);border-color:var(--teal-d)}
+.plan li.c{background:var(--mint);color:var(--teal-dd);font-weight:600}
+.plan li.c i{border-color:var(--teal-d);box-shadow:inset 0 0 0 4px #fff;background:var(--teal-d)}
+.hc.h .ar{font-family:'HadithAR','Amiri',serif;font-size:24px;line-height:1.8;color:var(--teal-dd);direction:rtl;text-align:right}
+.hc.h small{display:block;color:var(--pink-d);font-weight:600;margin-top:4px}
+.cur{position:absolute;z-index:4;display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:#fff;pointer-events:none}
+.cur svg{width:18px;height:18px;flex:0 0 18px}
+.cur b{padding:3px 10px;border-radius:999px;background:var(--c);font-weight:600}
+.cur.c1{--c:#7b4fd6;inset-inline-start:22%;top:-14px}
+.cur.c2{--c:var(--teal-d);inset-inline-end:26%;bottom:-22px}
+/* live-class screen */
+.mock{position:relative;background:#fff;color:var(--ink);border-radius:24px;overflow:hidden}
+.mock .bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#f3f7f6;border-bottom:var(--bd);font-size:13px;color:var(--ink2)}
+.mock .bar i{width:10px;height:10px;border-radius:50%;background:#e2e8e6;flex:0 0 10px}
+.mock .bar i:nth-child(1){background:#ff6b6b}.mock .bar i:nth-child(2){background:#ffc542}.mock .bar i:nth-child(3){background:#3ccf7a}
+.mock .live{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;font-weight:600;color:#c81e4e;background:#fdeaf0;padding:3px 10px;border-radius:999px}
+.mock .live::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.mock .stage{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:14px;padding:16px}
+[dir=rtl] .mock .stage{direction:rtl}
+.mock .board{background:linear-gradient(160deg,#f2fbf8,#e3f4ef);border-radius:18px;padding:22px 16px 16px;text-align:center;position:relative}
+.mock .board small{display:inline-block;font-size:12.5px;font-weight:600;color:var(--teal-d);background:#fff;padding:3px 10px;border-radius:999px}
+.mock .ayah2{font-family:'Uthmani','HadithAR',serif;font-size:clamp(30px,3.2vw,42px);line-height:1.9;color:var(--teal-dd);margin-top:8px;direction:rtl}
+.mock .ayah2 span{color:#c81e4e}
+.mock .letters{display:flex;justify-content:center;gap:8px;margin-top:8px;direction:rtl}
+.mock .letters span{width:44px;height:44px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;font-family:'Uthmani','HadithAR',serif;font-size:26px;color:var(--ink);box-shadow:var(--sh1);padding-bottom:4px}
+.mock .letters span.on{background:var(--teal-d);color:#fff}
+.mock .ppl{display:grid;gap:10px;align-content:start}
+.mock .cam{aspect-ratio:1/1;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:12px;font-weight:600;color:var(--ink2);background:var(--c)}
+.mock .cam b{width:46px;height:46px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:20px;color:var(--ink);box-shadow:var(--sh1)}
+.mock .foot{display:flex;align-items:center;gap:14px;padding:0 16px 16px}
+.mock .prog2{flex:1}
+.mock .prog2 div{display:flex;justify-content:space-between;font-size:12.5px;font-weight:600;color:var(--ink2);margin-bottom:6px}
+.mock .prog2 p{height:8px;border-radius:8px;background:#e7efed;overflow:hidden}
+.mock .prog2 p i{display:block;height:100%;width:68%;border-radius:8px;background:linear-gradient(90deg,var(--teal),var(--teal-d))}
+[dir=rtl] .mock .prog2 p i{background:linear-gradient(270deg,var(--teal),var(--teal-d))}
+.mock .stars2{color:#e8a800;font-size:18px;letter-spacing:2px;white-space:nowrap}
+/* numbers strip under the hero */
+.nums{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border:var(--bd);border-radius:var(--r1);box-shadow:var(--sh2);margin-top:-56px;position:relative;z-index:4;overflow:hidden}
+.nums li{padding:26px 22px;text-align:center;border-inline-start:var(--bd)}
+.nums li:first-child{border-inline-start:0}
+.nums b{display:block;font-family:var(--fd);font-size:40px;font-weight:800;color:var(--teal-d);line-height:1.1;font-variant-numeric:tabular-nums}
+.nums small{display:block;font-size:14.5px;color:var(--ink2);margin-top:4px}
+/* "why us": split with checklist + coloured panel (21st reference: Prezi) */
+.split2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.checks{list-style:none;padding:0;display:grid;gap:16px;margin:26px 0 32px}
+.checks li{display:flex;gap:12px;align-items:flex-start;line-height:1.7;color:var(--ink2);font-size:16px}
+.checks li svg{width:24px;height:24px;flex:0 0 24px;margin-top:2px}
+.checks b{color:var(--ink);font-weight:600}
+.panel{position:relative;border-radius:32px;background:linear-gradient(150deg,#16908f,#0b4a4a);min-height:460px;padding:48px 36px;overflow:hidden;display:grid;place-items:center;box-shadow:var(--sh3)}
+.panel::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;inset-inline-end:-140px;top:-160px;background:radial-gradient(circle,rgba(246,201,14,.35),transparent 65%)}
+.panel::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;inset-inline-start:-120px;bottom:-180px;background:radial-gradient(circle,rgba(214,36,110,.32),transparent 65%)}
+.panel .hq2{position:relative;z-index:2;width:100%;max-width:440px;box-shadow:var(--sh3);border:0}
+.panel .tag2{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;background:#fff;border-radius:16px;padding:10px 16px 10px 12px;box-shadow:var(--sh3);font-size:13.5px;color:var(--ink2);text-align:start}
+[dir=rtl] .panel .tag2{padding:10px 12px 10px 16px}
+.panel .tag2 .ico{width:34px;height:34px;flex:0 0 34px}
+.panel .tag2 b{display:block;font-family:var(--fd);font-size:15px;color:var(--ink)}
+.panel .tag2.t1{inset-inline-start:24px;bottom:28px}
+.panel .tag2.t2{inset-inline-end:24px;top:28px}
+/* steps with a small UI preview on a gradient panel (21st reference: Lyssna "How it works") */
+.steps .step{padding:0;overflow:hidden;background:#fff;transition:transform .25s ease-out,box-shadow .25s ease-out}
+.steps .step:hover{transform:translateY(-4px);box-shadow:var(--sh3)}
+.step .sv{height:190px;display:flex;align-items:center;justify-content:center;padding:22px;background:var(--g)}
+.step:nth-child(1){--g:linear-gradient(135deg,#a7f3d0,#7dd3fc 55%,#c4b5fd)}
+.step:nth-child(2){--g:linear-gradient(135deg,#fbcfe8,#f9a8d4 45%,#fde68a)}
+.step:nth-child(3){--g:linear-gradient(135deg,#fde68a,#a7f3d0 55%,#93c5fd)}
+.steps .step .sn{display:inline-flex;width:30px;height:30px;border:1.5px solid var(--ink);border-radius:8px;align-items:center;justify-content:center;font-weight:700;font-size:14px;margin:22px 24px 0}
+.steps .step h3{margin:12px 24px 6px}
+.steps .step p{margin:0 24px 26px}
+.mini{background:#fff;border-radius:14px;box-shadow:0 14px 30px rgba(15,47,47,.14);padding:14px 16px;width:min(250px,100%);font-size:12.5px;color:var(--ink2);text-align:start;transition:transform .3s ease-out}
+.step:hover .mini{transform:translateY(-4px) scale(1.02)}
+.mini b{display:block;font-family:var(--fd);font-size:14px;color:var(--ink);margin-bottom:8px}
+.mini .ln{height:30px;border-radius:8px;border:1.5px solid #e2ebe9;margin-top:6px;display:flex;align-items:center;padding:0 10px;color:#9bb2ae}
+.mini .go{margin-top:10px;height:30px;border-radius:999px;background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600}
+.mini .days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:4px}
+.mini .days span{aspect-ratio:1;border-radius:7px;background:#f1f6f5;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:11px}
+.mini .days span.on{background:var(--teal-d);color:#fff}
+.mini .tm{display:flex;gap:6px;margin-top:10px}
+.mini .tm span{flex:1;text-align:center;padding:6px 0;border-radius:8px;border:1.5px solid #e2ebe9;font-weight:600}
+.mini .tm span.on{border-color:var(--teal-d);color:var(--teal-dd);background:var(--mint)}
+.mini.cert{text-align:center}
+.mini.cert .ico{width:46px;height:46px;margin:0 auto 6px}
+.mini.cert .st{color:#e8a800;letter-spacing:2px;font-size:15px}
+/* scroll reveal (ui-ux-pro-max: fade + 14px rise, ~450ms, ease-out, once; off under reduced motion) */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .45s ease-out var(--rd,0ms),transform .55s cubic-bezier(.2,.8,.2,1) var(--rd,0ms)}
+.rv.in{opacity:1;transform:none}
+.nav{transition:box-shadow .25s ease-out}
+.nav.sc{box-shadow:0 6px 24px rgba(15,47,47,.08)}
+.more svg{transition:transform .2s ease-out}
+.more:hover svg{transform:translateX(4px)}
+[dir=rtl] .more:hover svg{transform:scaleX(-1) translateX(4px)}
+.pill.pk::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .6s ease-out}
+.pill.pk{position:relative;overflow:hidden}
+.pill.pk:hover::after{transform:translateX(120%)}
+/* closing CTA picks up the hero grid */
+.cta2::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(circle at 50% 40%,#000,transparent 75%);mask-image:radial-gradient(circle at 50% 40%,#000,transparent 75%)}
+@media(max-width:1180px){.ahero .mock{width:min(520px,100%)}.hc{width:220px;padding:14px}.hc.p{inset-inline-start:0}.hc.h{inset-inline-end:0}}
+@media(max-width:1060px){.split2{grid-template-columns:minmax(0,1fr);gap:40px}}
+@media(max-width:900px){
+  .hcol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:44px}
+  .hcol .mock{grid-column:1/-1}
+  .hc{position:static;width:auto}
+  .cur{display:none}
+  .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nums li:nth-child(3){border-inline-start:0}
+  .nums li:nth-child(n+3){border-top:var(--bd)}
+}
+@media(max-width:560px){
+  .ahero{padding:44px 0 100px}
+  .hcol{grid-template-columns:minmax(0,1fr)}
+  .hc{display:none}
+  .nums b{font-size:32px}
+  .panel{min-height:0;padding:96px 18px 96px}
+}
 
 /* ---------- facts strip ---------- */
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border:var(--bd);border-radius:var(--r1);box-shadow:var(--sh2);margin-top:-56px;position:relative;z-index:3;overflow:hidden}
@@ -680,6 +790,14 @@ body{background:var(--ground);font-family:var(--ft);color:var(--ink);-webkit-fon
 .faq details[open] summary i{transform:rotate(45deg);background:var(--teal-d);color:#fff}
 .faq details p{padding:0 22px 22px;color:var(--ink2);line-height:1.8}
 .faqwrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:56px;align-items:start}
+/* FAQ as hairline rows (21st reference: Tella) */
+.faq{gap:0;border-top:1px solid var(--line)}
+.faq details{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent}
+.faq details[open]{box-shadow:none}
+.faq summary{padding:22px 4px;font-size:18px;min-height:64px}
+.faq summary:hover{color:var(--teal-d)}
+.faq details p{padding:0 4px 24px;max-width:64ch}
+.faq details[open] p{animation:rise .35s ease-out both}
 
 /* ---------- CTA ---------- */
 .cta2{position:relative;overflow:hidden;border-radius:32px;padding:60px 40px;text-align:center;background:linear-gradient(135deg,var(--teal-dd) 0%,#0f6a6a 60%,var(--teal-d) 100%);color:#fff;box-shadow:var(--sh3)}
@@ -905,7 +1023,6 @@ footer.af .pattern{opacity:.5}
 .hpicw.has .hpic{display:block}
 .hpicw.has .blocks{display:none}
 .hpicw.has~.iqra{display:none}
-.hpicw:not(.has)~.hfloat{display:none}
 .phead .art.opt{aspect-ratio:16/10}
 .ccard .art .pic{transition:transform .5s ease-out}
 .ccard:hover .art .pic{transform:scale(1.05)}
@@ -953,11 +1070,12 @@ footer.af .pattern{opacity:.5}
   .tool{flex-direction:row}
   .tool .th{min-height:0;width:38%;flex:0 0 38%}
 }
-@media(max-width:900px){.ahero .grid{grid-template-columns:minmax(0,1fr);gap:48px}.blocks{max-width:420px}.hfloat.b{inset-inline-end:8px}.hfloat.a{inset-inline-start:8px}}
+@media(max-width:900px){.ahero .grid{grid-template-columns:minmax(0,1fr);gap:48px}.hframe{max-width:560px;margin-inline:auto;width:100%}.hfloat.b{inset-inline-end:0}.hfloat.a{inset-inline-start:0}.mock,[dir=rtl] .mock{transform:none}}
 @media(max-width:760px){
   .sec{padding:64px 0}.sec.tight{padding:36px 0}
   .cw{padding:0 16px}
-  .ahero{padding:40px 0 90px}
+  .ahero{padding:44px 0 110px}
+  .hstats{grid-template-columns:repeat(2,auto);gap:16px 40px}
   .feats,.steps,.tgrid,.vm,.cgrid2,.why ul{grid-template-columns:minmax(0,1fr)}
   .band{padding:32px 20px;border-radius:24px}
   .unitstack{grid-template-columns:minmax(0,1fr)}
@@ -987,7 +1105,9 @@ footer.af .pattern{opacity:.5}
   .blocks{gap:10px}
   .blk{border-radius:18px}
   .hfloat{padding:8px 12px;font-size:12.5px}.hfloat b{font-size:14px}.hfloat .ico{width:30px;height:30px;flex-basis:30px}
-  .hfloat.b{top:-14px}
+  .hfloat.b{top:-30px}
+  .hframe{padding-top:34px}
+  .mock .stage{grid-template-columns:minmax(0,1fr) 92px}.mock .cam b{width:36px;height:36px;font-size:16px}.mock .letters span{width:36px;height:36px;font-size:21px}.mock .ayah2{white-space:normal}
 }
 </style>
 </head>
@@ -1656,8 +1776,20 @@ function renderChrome(){
 document.addEventListener('click',e=>{ if(!e.target.closest('.dd')) document.querySelectorAll('.dd.open').forEach(d=>d.classList.remove('open')); },true);
 
 /* ---------- helpers ---------- */
-function reveal(){ const els=document.querySelectorAll('#app .rv:not(.in)'); if(!('IntersectionObserver' in window)){ els.forEach(e=>e.classList.add('in')); return; }
-  const io=new IntersectionObserver(es=>es.forEach(x=>{ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target);} }),{rootMargin:'0px 0px -40px 0px'}); els.forEach(e=>io.observe(e)); }
+const RV_SEL='.shead,.why>div,.split2>div,.ccard,.tool,.steps .step,.tcard,.faq,.faqwrap>div,.cta2,.hero2,.csub,.sbox,.feat,.vmc,.ccon,.intro,.packbox,.perks,.fcard,.nums,.band-full .shead,.center>.h2';
+function countUp(el){ const n=+el.dataset.count, t0=performance.now(), d=1200;
+  const f=t=>{ const k=Math.min(1,(t-t0)/d), v=Math.round(n*(1-Math.pow(1-k,3))); el.textContent=AR(v); if(k<1) requestAnimationFrame(f); }; requestAnimationFrame(f); }
+function reveal(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return; // content simply stays visible
+  const all=[...document.querySelectorAll(RV_SEL.split(',').map(x=>'#app '+x).join(','))];
+  const els=all.filter(e=>!all.some(p=>p!==e&&p.contains(e)));
+  const io=new IntersectionObserver(es=>es.forEach(x=>{ if(!x.isIntersecting) return; const e=x.target; io.unobserve(e);
+    e.classList.add('in'); e.querySelectorAll('[data-count]').forEach(countUp);
+    // drop the reveal classes afterwards so hover transitions are not delayed
+    setTimeout(()=>{ e.classList.remove('rv','in'); e.style.removeProperty('--rd'); },650+(parseInt(e.style.getPropertyValue('--rd'))||0)); }),{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(e=>{ const sib=[...e.parentElement.children].filter(x=>els.includes(x)); e.style.setProperty('--rd',Math.min(sib.indexOf(e),5)*80+'ms'); e.classList.add('rv'); io.observe(e); });
+}
+addEventListener('scroll',()=>{ const n=document.getElementById('nav'); if(n) n.classList.toggle('sc',scrollY>8); },{passive:true});
 const WAVE=(c)=>`<svg class="wv" viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0 34C240 74 480 0 720 24s480 40 720 10v36H0z" fill="${c||'#f6fbfb'}"/></svg>`;
 const head=(o)=>`<section class="phead${o.art||o.pic?'':' simple'}" style="--c1:${o.c1||'#0b4f4f'};--c2:${o.c2||'#1c9596'}"><div class="pattern lt"></div><div class="cw"><div>
   <div class="crumb"><a data-go="#/">${T('الرئيسية','Home')}</a>${(o.crumbs||[]).map(c=>` › <a data-go="${c[0]}">${L(c[1])}</a>`).join('')}</div>
@@ -1678,28 +1810,40 @@ const totalLessons=()=>DATA.units.reduce((a,u)=>a+u.lessons.length,0);
 
 function acHome(){
   const h1=HAD[0];
-  const B=[['ا','#3fb8b9'],['ق','#d6246e'],['ر','#7b5bd6'],['أ','#e9a400']];
-  const toolHead=[`<span class="tt q">نُورُ ٱلْبَيَانِ</span>`,`<span class="tt h">الأربعون النووية</span>`,`<span class="tt h">استمع للقرآن</span>`];
+  const stepVis=[`<div class="mini"><b>${T('حصة تجريبية مجانية','Free trial class')}</b><div class="ln">${T('اسم الطالب','Student name')}</div><div class="ln">${T('العمر','Age')}</div><div class="go">${T('احجز','Book')}</div></div>`,
+    `<div class="mini"><b>${T('اختر مواعيدك','Pick your times')}</b><div class="days">${(EN()?'SMTWTFS':'حنثرخجس').split('').map((d,i)=>`<span class="${i===1||i===4?'on':''}">${d}</span>`).join('')}</div><div class="tm"><span>${T('٤:٠٠ م','4:00 pm')}</span><span class="on">${T('٥:٠٠ م','5:00 pm')}</span><span>${T('٦:٠٠ م','6:00 pm')}</span></div></div>`,
+    `<div class="mini cert">${IC('medal')}<b>${T('شهادة إتمام','Certificate of completion')}</b><div class="st">★★★★★</div></div>`];
+    const toolHead=[`<span class="tt q">نُورُ ٱلْبَيَانِ</span>`,`<span class="tt h">الأربعون النووية</span>`,`<span class="tt h">استمع للقرآن</span>`];
   const toolText=[[`${AR(DATA.units.length)} وحدات و${AR(totalLessons())} درسًا من كتاب التأسيس، بكل الأمثلة برسم المصحف والتشكيل الأحمر.`,`${DATA.units.length} units and ${totalLessons()} lessons from our reading book, every example in Uthmani script with red tashkeel.`],[`${AR(HAD.length)} حديثًا بالعربية والإنجليزية، مع رسومات تشرح المعنى ودروس عملية للطفل.`,`${HAD.length} hadith in Arabic and English, with pictures that explain each one and practical lessons.`],['١١٤ سورة بأصوات كبار القرّاء، مع تشغيل تلقائي للسورة التالية.','All 114 surahs from many well-known reciters, with auto-play to the next surah.']];
   app.innerHTML=`<div class="ac">
-  <section class="ahero"><div class="pattern"></div><div class="cw grid">
-   <div>
+  <section class="ahero"><div class="hbg"></div><div class="cw">
+   <div class="htxt">
     <span class="eyebrow">${T('حصص مباشرة فردية مع معلمين أزهريين','Live one-to-one classes with Al-Azhar tutors')}</span>
     <h1>${T('علّم طفلك القرآن <em>بحبّ وإتقان</em>','Teach your child the Quran, <em>with love</em>')}</h1>
     <p class="lead">${T('كثير من المسلمين يقرؤون القرآن لكن لا يرتّلونه بشكل صحيح. نركّز على النطق والتجويد مع معلمين أزهريين، في حصص مباشرة فردية تناسب وقتكم.','Many Muslims can read the Quran but can’t recite it correctly. We focus on pronunciation and Tajweed with Al-Azhar tutors, in live one-to-one classes at times that suit you.')}</p>
     <div class="ctas"><a class="pill pk lg" data-go="#/trial">${T('احجز حصة مجانية','Book a free trial')}</a><a class="pill ol lg" data-go="#/courses">${T('تصفّح الكورسات','Browse courses')}</a></div>
-    <ul class="trust"><li>${IC('cap')} ${T('معلمون أزهريون بإجازة','Al-Azhar tutors with Ijazah')}</li><li>${IC('users')} ${T('معلمون ومعلمات','Male and female tutors')}</li><li>${IC('medal')} ${T('شهادة إتمام','Certificate on completion')}</li></ul></div>
-   <div class="hframe">
-    <div class="hpicw">${PIC('hero','hpic')}<div class="blocks" role="img" aria-label="${T('مكعبات حروف تكتب: اقرأ','Letter blocks spelling Iqra, read')}">${B.map((b,i)=>`<div class="blk" style="--c:${b[1]};--i:${i}"><span>${b[0]}</span></div>`).join('')}<div class="shelf"></div></div></div>
-    <div class="hfloat a">${IC('🎁')}<div><b>${T('الحصة الأولى مجانًا','First class free')}</b><small>${T('جرّب ثم قرّر','Try it, then decide')}</small></div></div>
-    <div class="hfloat b">${IC('cap')}<div><b>${T('معلمون أزهريون','Al-Azhar tutors')}</b><small>${T('بإجازة في القرآن','With Ijazah in the Quran')}</small></div></div>
-    <p class="iqra"><b>${T('«اقْرَأْ»','“Iqra”: read')}</b>${T('أول كلمة نزلت من القرآن، ومنها تبدأ رحلة طفلك.','The first word revealed of the Quran, and where your child’s journey begins.')}</p>
+    <ul class="hchk">${[['الحصة الأولى مجانًا','First class free'],['مواعيد مرنة','Flexible times'],['خصم للعائلات','Family discounts'],['معلمون ومعلمات','Male and female tutors']].map(x=>`<li>${CHECK}${L(x)}</li>`).join('')}</ul>
+   </div>
+   <div class="hcol">
+    <div class="mock" role="img" aria-label="${T('شكل الحصة المباشرة على المنصة','What a live class looks like on the platform')}">
+     <div class="bar"><i></i><i></i><i></i><span>${T('حصة القرآن','Quran class')}</span><span class="live">${T('مباشر','Live')}</span></div>
+     <div class="stage">
+      <div class="board"><small>${T('سورة الفاتحة · الآية ١','Al-Fatihah · Ayah 1')}</small>
+       <div class="ayah2">بِسْمِ <span>ٱللَّهِ</span> ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+       <div class="letters"><span class="on">ب</span><span>س</span><span>م</span></div></div>
+      <div class="ppl"><div class="cam" style="--c:#fff4d1"><b>${T('م','T')}</b>${T('المعلم','Tutor')}</div><div class="cam" style="--c:#fde4ee"><b>${T('ط','S')}</b>${T('الطالب','Student')}</div></div>
+     </div>
+     <div class="foot"><div class="prog2"><div><span>${T('تقدّم الطالب','Student progress')}</span><span>${AR(68)}%</span></div><p><i></i></p></div><span class="stars2" aria-hidden="true">★★★</span></div>
+    </div>
+    <div class="hc p" aria-hidden="true"><div class="hct">${T('خطة طفلك','Your child’s plan')}<span>${T('نور البيان','Noor Al-Bayan')}</span></div>
+     <ul class="plan">${[['الحروف','Letters','d'],['الحركات','Short vowels','d'],['المدود','Long vowels','c'],['التنوين','Tanween','']].map(x=>`<li class="${x[2]}"><i>${x[2]==='d'?'✓':''}</i>${T(x[0],x[1])}</li>`).join('')}</ul></div>
+    <div class="hc h" data-go="#/h/${h1.n}" style="cursor:pointer"><div class="hct">${T('حديث اليوم','Hadith of the day')}</div><div class="ar">«${esc((h1.ar.match(/«([^»]+)»/)||[,''])[1].split('،').slice(0,1).join('،'))}»</div><small>${esc(EN()?h1.src[1]:h1.src[0])}</small></div>
+    <span class="cur c1" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l7 18 2.5-7.5L21 11z" fill="var(--c)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><b>${T('المعلم','Tutor')}</b></span>
+    <span class="cur c2" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l7 18 2.5-7.5L21 11z" fill="var(--c)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><b>${T('طفلك','Your child')}</b></span>
    </div>
   </div></section>
 
-  <div class="cw"><div class="facts">
-   ${[['live',['حصص مباشرة فردية','Live one-to-one'],['معلم مخصّص لطفلك','A dedicated tutor for your child']],['clock',['مواعيد مرنة','Flexible times'],['في الوقت الذي يناسبكم','At times that suit you']],['tag',['خصم للعائلات','Family discounts'],['عند تسجيل أكثر من فرد','When siblings join too']],['🎁',['الحصة الأولى مجانًا','First class free'],['جرّب ثم قرّر','Try it, then decide']]].map(x=>`<div class="fact">${IC(x[0])}<div><b>${L(x[1])}</b><small>${L(x[2])}</small></div></div>`).join('')}
-  </div></div>
+  <div class="cw"><ul class="nums">${[[COURSES.length,['مسارات تعليمية','Learning paths']],[totalLessons(),['درسًا تفاعليًا','Interactive lessons']],[HAD.length,['حديثًا مشروحًا','Hadith explained']],[114,['سورة مسموعة','Surahs to listen to']]].map(x=>`<li><b data-count="${x[0]}">${AR(x[0])}</b><small>${L(x[1])}</small></li>`).join('')}</ul></div>
 
   <section class="sec"><div class="cw">
    <div class="shead"><div><span class="eyebrow">${T('مسارات التعلّم','Learning paths')}</span><h2 class="h2">${T('الكورسات','Our courses')}</h2><p class="lead">${T('من أول حرف حتى ختم القرآن، للأطفال والكبار والمسلمين الجدد. كل كورس يبدأ بحصة تجريبية مجانية.','From the first letter to the whole Quran, for kids, adults and new Muslims. Every course starts with a free trial class.')}</p></div><a class="more" data-go="#/courses">${T('كل الكورسات','All courses')}${ARW}</a></div>
@@ -1710,15 +1854,16 @@ function acHome(){
    <div class="tools">${TOOLS.map((t,i)=>`<a class="tool" data-go="${t[0]}" tabindex="0" style="--b:${t[4]}"><div class="th">${IC(t[3])}${toolHead[i]}</div><div class="tb"><h3>${L(t[1])}</h3><p>${L(toolText[i])}</p><span class="mr">${T('افتح','Open')}${ARW}</span></div></a>`).join('')}</div>
   </div></section>
 
-  <section class="sec"><div class="cw why">
+  <section class="sec"><div class="cw split2">
    <div><span class="eyebrow">${T('لماذا نحن','Why us')}</span><h2 class="h2">${T('لماذا يختار الأهالي <span class="mk2"><bdi>Muslims Kids</bdi>؟</span>','Why families choose Muslims Kids')}</h2>
     <p class="lead">${T('نستخدم أدوات حديثة حتى يستمتع الأطفال فعلًا بفتح كتاب الله، فتصبح التلاوة والفهم أسهل وأعمق.','We use modern tools so children truly enjoy opening the Book of Allah, and reciting and understanding become easier and deeper.')}</p>
-    <div class="hq2 solo" data-go="#/h/${h1.n}" style="cursor:pointer;margin-top:24px"><div class="ar">«${esc((h1.ar.match(/«([^»]+)»/)||[,''])[1].split('،').slice(0,1).join('،'))}»</div><div class="en">${esc(h1.te)}</div><small>${esc(EN()?h1.src[1]:h1.src[0])}</small></div></div>
-   <ul>${[['cap','#ffe4ee',['معلمون أزهريون بإجازة','Al-Azhar tutors with Ijazah'],['كل معلمينا خريجو جامعة الأزهر وحاصلون على إجازة في القرآن، ومنهم معلمات للبنات.','Every tutor graduated from Al-Azhar University and holds Ijazah in the Quran, with female tutors for girls.']],['📖','#d9f2ea',['منهج متدرّج','A step-by-step syllabus'],['من الحروف في نور البيان، إلى التجويد، إلى الحفظ والختمة.','From the letters in Noor Al-Bayan, to Tajweed, to memorization and completing the Quran.']],['medal','#fff4c2',['متابعة وشهادة','Progress and a certificate'],['المعلم يتابع مستوى الطالب في كل حصة، وشهادة بعد إتمام الكورس.','The tutor follows your child’s level every class, with a certificate at the end of the course.']],['shield','#e9e3ff',['بيئة آمنة','A safe environment'],['حصص فردية خاصة، في بيئة آمنة لك ولأطفالك.','Private one-to-one classes in a safe environment for you and your kids.']]].map(f=>`<li><div class="ib" style="--b:${f[1]}">${IC(f[0])}</div><div><h3>${L(f[2])}</h3><p>${L(f[3])}</p></div></li>`).join('')}</ul>
+    <ul class="checks">${[['cap','#ffe4ee',['معلمون أزهريون بإجازة','Al-Azhar tutors with Ijazah'],['كل معلمينا خريجو جامعة الأزهر وحاصلون على إجازة في القرآن، ومنهم معلمات للبنات.','Every tutor graduated from Al-Azhar University and holds Ijazah in the Quran, with female tutors for girls.']],['📖','#d9f2ea',['منهج متدرّج','A step-by-step syllabus'],['من الحروف في نور البيان، إلى التجويد، إلى الحفظ والختمة.','From the letters in Noor Al-Bayan, to Tajweed, to memorization and completing the Quran.']],['medal','#fff4c2',['متابعة وشهادة','Progress and a certificate'],['المعلم يتابع مستوى الطالب في كل حصة، وشهادة بعد إتمام الكورس.','The tutor follows your child’s level every class, with a certificate at the end of the course.']],['shield','#e9e3ff',['بيئة آمنة','A safe environment'],['حصص فردية خاصة، في بيئة آمنة لك ولأطفالك.','Private one-to-one classes in a safe environment for you and your kids.']]].map(f=>`<li>${CHECK}<span><b>${L(f[2])}</b> — ${L(f[3])}</span></li>`).join('')}</ul>
+    <a class="pill pk lg" data-go="#/trial">${T('احجز حصة مجانية','Book a free trial')}</a></div>
+   <div class="panel"><div class="hq2" data-go="#/h/${h1.n}" style="cursor:pointer"><div class="ar">«${esc((h1.ar.match(/«([^»]+)»/)||[,''])[1].split('،').slice(0,1).join('،'))}»</div><div class="en">${esc(h1.te)}</div><small>${esc(EN()?h1.src[1]:h1.src[0])}</small></div><div class="tag2 t1">${IC('cap')}<div><b>${T('معلم أزهري','Al-Azhar tutor')}</b>${T('بإجازة في القرآن','With Ijazah in the Quran')}</div></div><div class="tag2 t2">${IC('medal')}<div><b>${T('شهادة إتمام','Certificate')}</b>${T('بعد إنهاء الكورس','When the course is done')}</div></div></div>
   </div></section>
 
   <section class="sec paper"><div class="cw center"><span class="eyebrow">${T('كيف نبدأ','How it works')}</span><h2 class="h2">${T('ابدأ في ثلاث خطوات','Start in three steps')}</h2>
-   <ol class="steps" style="margin-top:44px">${[['form','#d9f2ea',['اطلب حصة تجريبية','Request a trial class'],['املأ النموذج في دقيقة، ونختار المعلم حسب مستوى طفلك.','Fill in the form in a minute; we match a tutor to your child’s level.']],['cal','#ffe4ee',['احجز باقتك','Book your package'],['إن أعجبتك الحصة المجانية احجز حصصك في الوقت الذي تختاره.','Happy with the free trial? Book your classes at the times you choose.']],['🏆','#fff4c2',['حقّق أهدافك','Reach your goals'],['تقدّم سريع مع معلم عربي بمنهج مصمّم لطفلك.','Progress fast with a native Arabic tutor and a syllabus made for your child.']]].map((s,i)=>`<li class="step" style="--c:${s[1]}"><div class="ring">${IC(s[0])}<i>${AR(i+1)}</i></div><h3>${L(s[2])}</h3><p>${L(s[3])}</p></li>`).join('')}</ol>
+   <ol class="steps" style="margin-top:44px">${[['form','#d9f2ea',['اطلب حصة تجريبية','Request a trial class'],['املأ النموذج في دقيقة، ونختار المعلم حسب مستوى طفلك.','Fill in the form in a minute; we match a tutor to your child’s level.']],['cal','#ffe4ee',['احجز باقتك','Book your package'],['إن أعجبتك الحصة المجانية احجز حصصك في الوقت الذي تختاره.','Happy with the free trial? Book your classes at the times you choose.']],['🏆','#fff4c2',['حقّق أهدافك','Reach your goals'],['تقدّم سريع مع معلم عربي بمنهج مصمّم لطفلك.','Progress fast with a native Arabic tutor and a syllabus made for your child.']]].map((s,i)=>`<li class="step"><div class="sv" aria-hidden="true">${stepVis[i]}</div><span class="sn">${AR(i+1)}</span><h3>${L(s[2])}</h3><p>${L(s[3])}</p></li>`).join('')}</ol>
    <div style="margin-top:36px"><a class="pill pk lg" data-go="#/trial">${T('ابدأ بالخطوة الأولى','Take the first step')}</a></div>
   </div></section>
 
